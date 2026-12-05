@@ -6,8 +6,10 @@ job many hands can share, and you do not need to be a developer to help.
 
 ## What's welcome
 
-- **Broken or moved links.** The most valuable fix there is. A monthly link
-  check runs automatically, but a human report beats it every time.
+- **Broken or moved links.** The most valuable fix there is. A link check
+  runs on pull requests and once a month, but GitHub switches it off after
+  60 days without activity in the repository, and someone has to switch it
+  back on from the Actions tab. A human report beats it every time.
 - **Clearer sentences.** Many readers use English as a second language. If a
   sentence made you read it twice, simplifying it is a real contribution.
 - **Translations.** A translated copy (e.g. `site/es/index.html`) helps a
