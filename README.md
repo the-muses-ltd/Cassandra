@@ -23,10 +23,12 @@ remove economic barriers to education.
   for free?" instantly and personally, better than any hand-maintained
   directory ever could.
 - **Today.** Cassandra is a single static page that teaches the method
-  instead: how to set a learning goal, get a free AI assistant to build your
-  plan, anchor it on institutions that are reliably free, and turn study into
-  proof of skill. Give a person a fish and you feed them for a day; teach a
-  person to fish and you feed them for a lifetime.
+  instead: set a goal you can check, finish one whole course, test yourself
+  instead of rereading, study little and often, use a free AI assistant as a
+  tutor, and show your work. It ends with a short list of free courses that
+  we open and check by hand. The page was rewritten and redesigned in
+  December 2026; [`docs/2026-12-redesign.md`](docs/2026-12-redesign.md) says
+  why and records every link check.
 - **Next.** The Muses is turning to the gap that is still real: adaptive
   learning that is freely and widely available. It isn't, yet. That's the
   next chapter.
@@ -90,11 +92,15 @@ guide; the new work will happen under
 ## The repository
 
 ```
-site/               The entire website: index.html, 404.html, favicon.svg.
-                    No build step; what you see is what ships.
-docs/2026-reboot.md The decision record for the 2026 shift.
-.github/workflows/  A scheduled link check, the only automation left.
-netlify.toml        Tells Netlify to publish site/ as-is.
+site/                     The entire website: index.html, 404.html,
+                          favicon.svg. No build step; what you see is
+                          what ships.
+docs/2026-reboot.md       The decision record for the 2026 shift.
+docs/2026-12-redesign.md  The December 2026 rewrite: the audit, what
+                          changed, and every link checked.
+docs/screenshots/         Before and after screenshots for that rewrite.
+.github/workflows/        A scheduled link check, the only automation left.
+netlify.toml              Tells Netlify to publish site/ as-is.
 ```
 
 The 2019 application (React 16 / Apollo / create-react-app) and the

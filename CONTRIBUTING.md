@@ -30,6 +30,17 @@ directory is the thing Cassandra stopped doing. Every entry must be:
 3. **Broad enough to matter.** It should take a learner a real distance, not
    cover one narrow topic. One line of description must be enough to know
    when to use it.
+4. **Honest about money.** If anything costs money (a paid certificate, a
+   paid app on one platform), the entry says so, with the price where it is
+   fixed.
+
+The two study tools listed under the courses meet the same "free" rule but
+need not be institutions; keep that list to tools a step of the method uses.
+
+When you add or change an entry, open the link yourself, check on the
+provider's own pages what is free, record it in the table in
+[`docs/2026-12-redesign.md`](docs/2026-12-redesign.md) (or a newer record),
+and update the "Links checked" date at the top of the page.
 
 ## How to make a change
 

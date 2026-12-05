@@ -98,3 +98,9 @@ Muses' building energy, and the subject of its next chapter.
 
 The learning-paths prototype (Astro, four paths, 24 vetted resources) is
 preserved in this branch's git history alongside the 2019 app.
+
+## Postscript (December 2026): the page rewritten
+
+The one-page idea stood, but the page itself read as machine-made and some
+of its resource notes were wrong or out of date. It was rewritten and
+redesigned; see [`2026-12-redesign.md`](2026-12-redesign.md).
