@@ -8,4 +8,7 @@
   # opening site/index.html in a browser. Netlify skips a build when the
   # ignore command exits 0, which this does for every context except
   # production (master). Comment the line out to get previews back.
-  ignore = "test \"$CONTEXT\" != \"production\""
+  #
+  # TEMPORARY: commented out so the December 2026 redesign PR gets a deploy
+  # preview. Drop this commit before merging, unless previews should stay on.
+  # ignore = "test \"$CONTEXT\" != \"production\""
