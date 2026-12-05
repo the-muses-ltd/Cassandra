@@ -186,6 +186,6 @@ mistakes".
 
 - **OpenLearn** (The Open University): a strong fit, but its pages sit behind
   a bot check that blocked automated access, so it could not be verified for
-  this change. Worth a human check and a one-line addition.
+  this change and is not listed.
 - **The Odin Project**, **MDN Learn**, **Project Gutenberg**: free and fine,
   but they overlap freeCodeCamp or are not courses. Cut to keep the list short.
