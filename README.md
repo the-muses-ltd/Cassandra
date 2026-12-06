@@ -1,7 +1,7 @@
 # Cassandra
 
-**One page that teaches you how to learn anything online, free, and the story
-of why it's one page.**
+**One page that shows you how to find free ways to learn anything, and the
+story of why it's one page.**
 
 **[Read the page](https://cassandraedu.netlify.app)**, or open
 [`site/index.html`](site/index.html) in any browser.
@@ -23,9 +23,10 @@ remove economic barriers to education.
   for free?" instantly and personally, better than any hand-maintained
   directory ever could.
 - **Today.** Cassandra is a single static page that teaches the method
-  instead: how to set a learning goal, get a free AI assistant to build your
-  plan, anchor it on institutions that are reliably free, and turn study into
-  proof of skill. Give a person a fish and you feed them for a day; teach a
+  instead: five steps for finding free courses in any subject, from asking a
+  free AI assistant for named courses to telling a free course from a free
+  trial, then the places to look first, each with what it gives you free and
+  the catch. Give a person a fish and you feed them for a day; teach a
   person to fish and you feed them for a lifetime.
 - **Next.** The Muses is turning to the gap that is still real: adaptive
   learning that is freely and widely available. It isn't, yet. That's the
@@ -55,10 +56,11 @@ There's a quieter reason too. Directories rot. This repository sat untouched
 for six years and accumulated 391 open security alerts across its dependency
 tree, and an unmaintained resource site does worse than nothing, because dead
 links and stale picks mislead exactly the people with the least room for
-wasted effort. The page that replaced it is a single HTML file with zero
-dependencies, zero build step, and zero tracking. There is nothing left to
-rot. A page like that can be copied, translated, printed, and passed on, and
-it can sit unattended for years and still be true.
+wasted effort. The page that replaced it is one HTML file, with its fonts and
+two still images beside it: zero dependencies, zero build step, and zero
+tracking. There is nothing left to rot. A page like that can be copied,
+translated, printed, and passed on, and it can sit unattended for years and
+still be true.
 
 The full decision record lives in [`docs/2026-reboot.md`](docs/2026-reboot.md).
 
@@ -90,8 +92,9 @@ guide; the new work will happen under
 ## The repository
 
 ```
-site/               The entire website: index.html, 404.html, favicon.svg.
-                    No build step; what you see is what ships.
+site/               The entire website: index.html with its fonts/ and img/,
+                    404.html, favicon.svg. No build step; what you see is
+                    what ships.
 docs/2026-reboot.md The decision record for the 2026 shift.
 .github/workflows/  A scheduled link check, the only automation left.
 netlify.toml        Tells Netlify to publish site/ as-is.

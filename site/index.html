@@ -1,454 +1,379 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cassandra: how to learn anything online, free</title>
-<meta name="description" content="Cassandra used to be a directory of free learning resources. Now it is one page that teaches you how to find and structure free learning yourself, and points at what is still missing.">
+<title>How to find free ways to learn anything | Cassandra</title>
+<meta name="description" content="Five steps for finding free courses in any subject, and the places to look first, with what each gives you free and the catch.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="fonts/newsreader-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  :root {
-    --bg: #f8f6ef;
-    --bg-card: #fffdf8;
-    --ink: #1f2b2a;
-    --muted: #5b6a67;
-    --accent: #0f766e;
-    --accent-soft: rgba(15, 118, 110, 0.09);
-    --gold: #8a5c06;
-    --gold-soft: rgba(138, 92, 6, 0.10);
-    --rule: #ddd7c6;
-    --code-bg: #f2efe5;
-    --shadow: 0 1px 2px rgba(31, 43, 42, 0.05), 0 6px 18px -12px rgba(31, 43, 42, 0.18);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #101817;
-      --bg-card: #17211f;
-      --ink: #e9ece8;
-      --muted: #9db0ab;
-      --accent: #34d3bd;
-      --accent-soft: rgba(52, 211, 189, 0.10);
-      --gold: #d9a94e;
-      --gold-soft: rgba(217, 169, 78, 0.10);
-      --rule: #2a3634;
-      --code-bg: #1c2725;
-      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 22px -14px rgba(0, 0, 0, 0.6);
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-  body {
-    margin: 0;
-    background:
-      radial-gradient(70rem 32rem at 50% -12rem, var(--accent-soft), transparent 70%),
-      radial-gradient(50rem 26rem at 85% -8rem, var(--gold-soft), transparent 70%),
-      var(--bg);
-    color: var(--ink);
-    font-family: ui-serif, "Iowan Old Style", Georgia, "Times New Roman", serif;
-    font-size: 1.075rem;
-    line-height: 1.68;
-  }
-  ::selection { background: var(--accent); color: var(--bg); }
-  header, main, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
-  section { scroll-margin-top: 2rem; }
-  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  a:hover { text-decoration-thickness: 2px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-  p { margin: 0.95rem 0; }
+@font-face{font-family:'Cass Book';src:url(fonts/newsreader-latin-300-normal.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Cass Book';src:url(fonts/newsreader-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cass Book';src:url(fonts/newsreader-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Cass Book';src:url(fonts/newsreader-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+html,body{margin:0;background:#0b0d11}
+/* VOICE everyday, calm: The Muses talking to a learner, in a library at night.
+   IDEA Borges's Library of Babel: hexagonal galleries around an air shaft, repeating below without end,
+        lit by two lamps each. The page is a catalogue kept in that library.
+   PICTURE the shaft from inside, drawn live: near galleries crisp and lamplit, far ones lost in fog, the
+        centre dark. It lies behind the masthead and title and fades into the page's ink on every side.
+   COLOUR ink black ground, cool greys for stone and shelving, books in ink, slate and bone, one warm
+        lamplight amber for the lamps and for what passes a check. No brown.
+   TYPE Newsreader throughout: light for the title and headings, regular for text, italic for labels;
+        a system monospace only for web addresses and search operators.
+   LAYOUT laptop: the shaft to the right of the title, which sits on a darkened, calm part of the scene;
+        phone: the shaft in the upper half, the title over its fading lower edge, then the lede.
+   MOTION a descent of one floor every 16 s that loops without a seam; only while on screen; Pause
+        motion; the still picture under reduced motion or without WebGL. */
+.dL{--bg:#000;--hi:#fff;--tx:#d6d6d6;--mid:#a6a6a6;--low:#8c8c8c;--line:#2e2e2e;--box:#0b0b0b;--edge:#383838;--dot:#2e2e2e;--fill:#2a2a2a;--ring:#737373;
+position:relative;background:var(--bg);color:var(--tx);font-family:'Cass Mono',ui-monospace,Menlo,Consolas,monospace;font-size:15px;line-height:1.65;color-scheme:dark;font-variant-ligatures:none;font-feature-settings:"calt" 0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-wrap:break-word}
+.dL *{box-sizing:border-box}
+.dL .wrap{max-width:1360px;margin:0 auto;padding:0 max(20px,5vw)}
+.dL p{margin:0 0 14px}
+.dL p,.dL li,.dL dd,.dL figcaption{text-wrap:pretty}
+.dL a{color:var(--hi);text-decoration-line:underline;text-decoration-thickness:1px;text-decoration-color:#808080;text-underline-offset:.24em}
+.dL a:hover{text-decoration-color:var(--hi)}
+.dL a:focus-visible{outline:2px solid var(--hi);outline-offset:3px;text-decoration-color:var(--hi)}
+.dL .skip{position:absolute;left:-9999px;top:12px;background:var(--bg);padding:6px 10px;z-index:2}
+.dL .skip:focus{left:12px}
+.dL .mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;padding-top:22px;font-size:13px;color:var(--mid)}
+.dL .mast p{margin:0}
+.dL .mast b{font-size:15px;font-weight:700;color:var(--hi);margin-right:1ch}
+.dL h1{font-weight:300;font-size:clamp(32px,8.6vw,76px);line-height:1.1;letter-spacing:-.04em;color:var(--hi);margin:64px 0 26px;max-width:12em}
+.dL h1::after{content:"";display:inline-block;width:.46em;height:.8em;margin-left:.14em;background:var(--hi);vertical-align:-.05em}
+.dL .lede{max-width:62ch;color:var(--hi)}
+.dL .then{max-width:62ch;margin:0}
+.dL .sec{margin-top:96px}
+.dL h2{font-weight:400;font-size:21px;line-height:1.3;letter-spacing:-.02em;color:var(--hi);margin:0 0 34px;padding-top:18px;border-top:1px solid var(--line)}
+.dL .steps{list-style:none;margin:0;padding:0;counter-reset:st}
+.dL .step{counter-increment:st;position:relative;padding-left:3ch;margin:0 0 56px}
+.dL .step::before{content:counter(st);position:absolute;left:0;top:0;color:var(--low)}
+.dL .step h3{font-size:15px;font-weight:700;line-height:1.5;color:var(--hi);margin:0 0 10px;text-wrap:balance}
+.dL .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dL .side{margin-top:20px;max-width:560px}
+.dL .prompt{margin:0;border:1px solid var(--edge);background:var(--box);padding:14px 16px 4px}
+.dL .prompt figcaption{font-size:13px;color:var(--mid);margin:0 0 10px}
+.dL .prompt p{font-size:14px;line-height:1.7;color:var(--hi);margin:0 0 10px}
+.dL .blank{background:var(--fill);padding:1px 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dL .dg{margin:0 0 22px;font-size:13px;line-height:1.3;color:var(--mid)}
+.dL .dg .sqs{display:flex;gap:3px}
+.dL .dg .end{white-space:nowrap}
+.dL .intro{max-width:62ch;margin:0 0 30px}
+.dL .about p{max-width:62ch}
+.dL footer{margin-top:80px;padding:20px 0 48px;border-top:1px solid var(--line);font-size:13px;color:var(--mid)}
+.dL footer p{margin:0}
+@media (min-width:720px){
+.dL{font-size:16px}
+}
+@media (min-width:1200px){
+.dL{font-size:16px}
+.dL .wrap{padding:0 64px}
+.dL .mast{padding-top:34px;font-size:14px}
+.dL .mast b{font-size:16px}
+.dL .g{display:grid;grid-template-columns:112px minmax(0,656px) minmax(340px,1fr);column-gap:48px}
+.dL .g>*{grid-column:2}
+.dL .hero{grid-template-rows:auto auto auto 1fr}
+.dL .hero h1{grid-column:1/-1;margin:120px 0 52px}
+.dL .hero .lede{grid-row:2;font-size:18px;line-height:1.6;margin-bottom:22px}
+.dL .hero .then{grid-row:3}
+.dL .sec{margin-top:136px}
+.dL h2{font-size:28px;margin-bottom:52px}
+.dL .steps{grid-column:1/-1}
+.dL .step{display:grid;grid-template-columns:112px minmax(0,656px) minmax(340px,1fr);grid-template-rows:repeat(5,auto) 1fr;column-gap:48px;align-items:start;padding-left:0;margin-bottom:76px}
+.dL .step::before{position:static;grid-column:1;grid-row:1/-1;font-size:44px;font-weight:300;line-height:1;letter-spacing:-.04em;color:var(--hi);margin-top:-4px}
+.dL .step>*{grid-column:2}
+.dL .step>.side{grid-column:3;grid-row:1/-1;margin:2px 0 0;max-width:440px}
+.dL .step h3{font-size:17px}
+.dL footer{margin-top:120px;padding-left:160px}
+}
 
-  /* ---------- Header & hero ---------- */
-  header {
-    padding-top: 2.75rem;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-size: 0.78rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  header svg { flex: none; }
-  header .brand { color: var(--accent); font-weight: 800; }
-  h1 {
-    font-size: clamp(2.3rem, 6.5vw, 3.4rem);
-    line-height: 1.08;
-    letter-spacing: -0.015em;
-    margin: 1.4rem 0 0.9rem;
-    font-weight: 700;
-    text-wrap: balance;
-  }
-  h1 .shine {
-    background: linear-gradient(100deg, var(--accent), var(--gold));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-  .lede {
-    font-size: clamp(1.1rem, 2.6vw, 1.25rem);
-    color: var(--muted);
-    margin: 0 0 1.6rem;
-    max-width: 38rem;
-    text-wrap: pretty;
-  }
-  nav.toc { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; }
-  nav.toc a {
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-size: 0.82rem;
-    font-weight: 600;
-    text-decoration: none;
-    color: var(--ink);
-    border: 1px solid var(--rule);
-    background: var(--bg-card);
-    border-radius: 999px;
-    padding: 0.38rem 0.9rem;
-    box-shadow: var(--shadow);
-  }
-  nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+.dL code{font:inherit;color:var(--hi);background:var(--fill);padding:1px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dL .ask{margin:30px 0;max-width:460px}
+.dL .ask .lb{margin:0 0 8px;font-size:13px;color:var(--mid)}
+.dL .ask .q{margin:0 0 24px;border:1px solid var(--edge);background:var(--box);padding:12px 14px;color:var(--hi);font-size:15px;line-height:1.55}
+.dL .ask ol{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.dL .ask li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;column-gap:12px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+.dL .ask i{position:relative;display:block;width:14px;height:14px;margin-top:4px;background:var(--dot)}
+.dL .ask i::after{content:"";position:absolute;inset:0;background:var(--hi)}
+.dL .ask i.o{background:transparent;outline:1px solid var(--low);outline-offset:-1px}
+.dL .ask i.o::after{content:none}
+.dL .ask .nm{display:block;color:var(--hi);font-size:14px;line-height:1.5}
+.dL .ask .by{display:block;color:var(--mid);font-size:13px;line-height:1.5}
+.dL .ask .vd{font-size:13px;line-height:1.5;padding-top:1px;color:var(--hi)}
+.dL .ask .drop .vd{color:var(--mid)}
+.dL .ask .strike{position:relative}
+.dL .ask .strike::after{content:"";position:absolute;left:0;right:0;top:55%;height:1px;background:var(--hi);transform-origin:0 50%}
+.dL .ask .dim{opacity:.55}
+.dL .ask figcaption{margin-top:14px;font-size:13px;line-height:1.55;color:var(--mid);max-width:42ch}
+.dL .dg i{position:relative;display:block;flex:none;width:11px;height:11px;background:var(--dot)}
+.dL .dg i::after{content:"";position:absolute;inset:0;background:var(--hi);opacity:0}
+.dL .dg i.f::after{opacity:1}
+.dL .dg-check{max-width:440px}
+.dL .dg-check .url{margin:0 0 12px;color:var(--hi);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dL .dg-check .r{display:flex;align-items:center;gap:1ch;margin:0 0 8px}
+.dL .dg-check .vd{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);color:var(--hi)}
+.dL .dg-search{max-width:440px}
+.dL .dg-search .bar{margin:0 0 12px;border:1px solid var(--edge);background:var(--box);padding:8px 12px;color:var(--hi);min-height:2.4em}
+.dL .dg-search ul{list-style:none;margin:0;padding:0}
+.dL .dg-search li{margin:0 0 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dL .dg-search b{font-weight:400;color:var(--hi)}
+.dL .dg-lib{max-width:440px}
+.dL .dg-lib .card{display:flex;justify-content:space-between;align-items:center;gap:2ch;max-width:300px;margin:0 0 14px;border:1px solid var(--edge);background:var(--box);padding:12px 14px;color:var(--hi)}
+.dL .dg-lib .bc{display:flex;gap:2px}
+.dL .dg-lib .bc i{width:5px;height:18px}
+.dL .dg-lib ul{list-style:none;margin:0 0 0 14px;padding:2px 0 0 14px;border-left:1px solid var(--edge)}
+.dL .dg-lib li{margin:0 0 8px}
+.dL .dg-lib b{font-weight:400;color:var(--hi)}
+.dL .dg-trial{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:440px}
+.dL .dg-trial .form{border:1px solid var(--edge);background:var(--box);padding:10px 12px 12px}
+.dL .dg-trial p{margin:0}
+.dL .dg-trial .fl{color:var(--hi);margin:0 0 10px}
+.dL .dg-trial .fld{margin:0 0 9px}
+.dL .dg-trial .box{display:block;height:20px;margin-top:4px;border:1px solid var(--edge)}
+.dL .dg-trial .card{color:var(--hi)}
+.dL .dg-trial .card .box{border-color:var(--hi)}
+.dL .dg-trial .btn{display:inline-block;margin-top:3px;padding:4px 8px;border:1px solid var(--ring);color:var(--hi)}
+.dL .dg-trial .note{margin-top:9px;color:var(--hi)}
+.dL .places{border-top:1px solid var(--line)}
+.dL .places .ph{display:none}
+.dL .places ul{list-style:none;margin:0;padding:0}
+.dL .place{position:relative;padding:18px 0 20px;border-bottom:1px solid var(--line)}
+.dL .place h3{margin:0 0 10px;font-size:15px;font-weight:700;line-height:1.45;color:var(--hi)}
+.dL .place dl{margin:0}
+.dL .place dt{font-size:13px;line-height:1.5;color:var(--low)}
+.dL .place dd{margin:0 0 12px}
+.dL .place dd:last-child{margin-bottom:0}
+@media (min-width:720px){
+.dL .place dl{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+.dL .place dt{margin:0 0 4px}
+.dL .place dd{margin:0}
+}
+@media (min-width:1200px){
+.dL .hero .ask{grid-column:3;grid-row:2/span 3;margin:7px 0 0}
+.dL .places{grid-column:1/-1}
+.dL .places .ph{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:32px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--low)}
+.dL .places .phc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+.dL .place{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:32px;padding:20px 0 22px}
+.dL .place h3{margin:0}
+.dL .place dl{grid-auto-flow:row;grid-template-rows:none}
+.dL .place dt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dL .step>.side{max-width:460px}
+}
 
-  /* ---------- Proverb centerpiece ---------- */
-  .proverb {
-    margin: 3.2rem auto 3.4rem;
-    max-width: 33rem;
-    text-align: center;
-    font-size: clamp(1.15rem, 3vw, 1.35rem);
-    line-height: 1.55;
-    font-style: italic;
-  }
-  .proverb .fishline {
-    display: flex;
-    align-items: center;
-    gap: 0.9rem;
-    margin-bottom: 1.1rem;
-    color: var(--gold);
-  }
-  .proverb .fishline::before,
-  .proverb .fishline::after {
-    content: "";
-    flex: 1;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, var(--rule));
-  }
-  .proverb .fishline::after { background: linear-gradient(90deg, var(--rule), transparent); }
-  .proverb strong { font-style: italic; font-weight: 700; color: var(--accent); }
+.dL .pm{display:none;appearance:none;-webkit-appearance:none;background:none;border:0;padding:6px 0;margin:-6px 0;font:inherit;font-size:13px;color:var(--mid);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#5a5a5a;text-underline-offset:.24em;cursor:pointer}
+.dL.m .pm{display:block}
+.dL .pm:hover{color:var(--hi);text-decoration-color:var(--hi)}
+.dL .pm:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+@keyframes p-word{0%,18.33%{opacity:0}18.42%,90%{opacity:1;animation-timing-function:ease-in-out}96%,100%{opacity:0}}
+@keyframes c-breathe{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes x-fade{0%,14.286%{opacity:0;animation-timing-function:ease-out}16.786%,75.000%{opacity:1;animation-timing-function:ease-in-out}80.714%,100%{opacity:0}}
+@keyframes x-fill{0%,14.286%{opacity:0;transform:scale(.4);animation-timing-function:ease-out}16.071%,75.000%{opacity:1;transform:none;animation-timing-function:ease-in-out}80.714%{opacity:0;transform:none}100%{opacity:0;transform:scale(.4)}}
+@keyframes x-word{0%,14.286%{opacity:0}14.357%,75.000%{opacity:1;animation-timing-function:ease-in-out}80.714%,100%{opacity:0}}
+@keyframes x-strike{0%,14.286%{transform:scaleX(0);animation-timing-function:ease-in-out}16.786%,75.000%{transform:scaleX(1);animation-timing-function:ease-in-out}80.714%,100%{transform:scaleX(0)}}
+@keyframes x-dim{0%,14.286%{opacity:1;animation-timing-function:ease-in-out}16.786%,75.000%{opacity:.55;animation-timing-function:ease-in-out}80.714%,100%{opacity:1}}
+@keyframes d-fade{0%,22.222%{opacity:0;animation-timing-function:ease-out}26.111%,84.444%{opacity:1;animation-timing-function:ease-in-out}93.333%,100%{opacity:0}}
+@keyframes d-fill{0%,22.222%{opacity:0;transform:scale(.4);animation-timing-function:ease-out}25.000%,84.444%{opacity:1;transform:none;animation-timing-function:ease-in-out}93.333%{opacity:0;transform:none}100%{opacity:0;transform:scale(.4)}}
+@keyframes d-word{0%,22.222%{opacity:0}22.333%,84.444%{opacity:1;animation-timing-function:ease-in-out}93.333%,100%{opacity:0}}
+@keyframes d-strike{0%,22.222%{transform:scaleX(0);animation-timing-function:ease-in-out}26.111%,84.444%{transform:scaleX(1);animation-timing-function:ease-in-out}93.333%,100%{transform:scaleX(0)}}
+@keyframes d-dim{0%,22.222%{opacity:1;animation-timing-function:ease-in-out}26.111%,84.444%{opacity:.55;animation-timing-function:ease-in-out}93.333%,100%{opacity:1}}
+/* Loops: only with the page's script (.m), only when the device allows motion, and not while the
+   reader has paused (.paused). Every element's resting style is its finished state, so a paused page
+   is the still page. Off screen (no .run) every loop holds where it is. Focus inside a figure shows it whole. */
+@media screen and (prefers-reduced-motion:no-preference){
+.dL.m:not(.paused) h1::after{animation:c-breathe 2.4s ease-in-out infinite}
+.dL.m:not(.paused) .ask .w{animation:x-word var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .ask .fade{animation:x-fade var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .ask i.f::after{animation:x-fill var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .ask .strike::after{animation:x-strike var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .ask .dim{animation:x-dim var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .dg .w{animation:d-word var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .dg .fade{animation:d-fade var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .dg i.f::after{animation:d-fill var(--P) linear calc(var(--d) - var(--t0)) infinite both}
+.dL.m:not(.paused) .prompt .w{animation:p-word var(--P) linear calc(.2s + var(--i) * 30ms - var(--t0)) infinite both}
+.dL.m [data-m]:not(.run),.dL.m [data-m]:not(.run)::before,.dL.m [data-m]:not(.run)::after,.dL.m [data-m]:not(.run) *,.dL.m [data-m]:not(.run) *::before,.dL.m [data-m]:not(.run) *::after{animation-play-state:paused!important}
+.dL.m [data-m]:focus-within *,.dL.m [data-m]:focus-within *::before,.dL.m [data-m]:focus-within *::after{animation:none!important}
+}
 
-  /* ---------- Sections ---------- */
-  .kicker {
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-size: 0.75rem;
-    font-weight: 800;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin: 4rem 0 0.3rem;
-  }
-  h2 {
-    font-size: clamp(1.55rem, 4vw, 1.95rem);
-    line-height: 1.2;
-    letter-spacing: -0.01em;
-    margin: 0 0 1rem;
-    text-wrap: balance;
-  }
-  .opener::first-letter {
-    float: left;
-    font-size: 3.4em;
-    line-height: 0.85;
-    padding: 0.06em 0.12em 0 0;
-    font-weight: 700;
-    color: var(--accent);
-  }
+.dL{--bg:#0b0d11;--hi:#eeede9;--tx:#d4d5d8;--mid:#a2a8b3;--low:#848b9b;--line:#232834;--box:#10131a;--edge:#353c4b;--dot:#272c37;--fill:#1e232d;--ring:#5f677a;--lamp:#f2b65a;
+font-family:'Cass Book',Georgia,'Times New Roman',serif;font-size:17px;line-height:1.6;font-variant-ligatures:common-ligatures;font-feature-settings:normal}
+.dL a{text-decoration-color:var(--ring)}
+.dL a:hover{text-decoration-color:var(--lamp)}
+.dL a:focus-visible{outline-color:var(--lamp)}
+.dL code,.dL .dg-check .url,.dL .dg-search{font-family:ui-monospace,Menlo,Consolas,monospace}
+.dL code{font-size:.84em;padding:2px 5px}
+.dL .mast{font-size:15px}
+.dL .mast b{font-size:17px;font-weight:600}
+.dL .mast span{font-style:italic}
+.dL .pm{font-size:15px;font-style:italic;color:var(--mid)}
+.dL .pm:hover{color:var(--lamp);text-decoration-color:var(--lamp)}
+.dL .pm:focus-visible{outline-color:var(--lamp)}
+.dL h1{font-weight:300;font-size:clamp(40px,10.6vw,96px);line-height:1.02;letter-spacing:-.022em;margin:34px 0 26px;max-width:10.5em}
+.dL h1::after{content:none}
+.dL .lede{font-size:19px;line-height:1.55}
+.dL .then{font-size:17px}
+.dL h2{font-weight:300;font-size:30px;line-height:1.2;letter-spacing:-.015em}
+.dL .step::before{font-weight:300;color:var(--low)}
+.dL .step h3{font-size:20px;font-weight:600;line-height:1.35;letter-spacing:-.005em}
+.dL .ask .lb,.dL .ask figcaption,.dL .prompt figcaption,.dL .place dt,.dL .places .ph{font-style:italic}
+.dL .ask .lb{font-size:15px}
+.dL .ask .q{font-size:19px;font-style:italic;line-height:1.45}
+.dL .ask .nm{font-size:17px;font-weight:600;line-height:1.4}
+.dL .ask .by{font-size:15px}
+.dL .ask .vd{font-size:15px;font-style:italic;color:var(--lamp)}
+.dL .ask .drop .vd{color:var(--mid)}
+.dL .ask i{margin-top:6px}
+.dL .ask i::after{background:var(--lamp)}
+.dL .ask figcaption{font-size:15px;max-width:44ch}
+.dL .prompt p{font-size:17px;line-height:1.6}
+.dL .prompt figcaption{font-size:15px}
+.dL .dg{font-size:15px;line-height:1.45}
+.dL .dg-check .url{font-size:12px}
+.dL .dg-check i::after{background:var(--lamp)}
+.dL .dg-check .vd{color:var(--lamp);font-style:italic}
+.dL .dg-search{font-size:12.5px;line-height:1.5}
+.dL .dg-lib .card{font-style:italic}
+.dL .dg-lib li{font-style:italic;color:var(--mid)}
+.dL .dg-lib b{font-style:normal;font-weight:600}
+.dL .dg-trial .fl{font-weight:600}
+.dL .dg-trial .fld{font-style:italic}
+.dL .dg-trial .btn{font-size:14px}
+.dL .dg-trial .note{font-style:italic}
+.dL .place h3{font-size:18px;font-weight:600}
+.dL .place dt{font-size:15px}
+.dL .places .ph{font-size:15px}
+.dL footer{font-size:15px}
+@media (min-width:720px){
+.dL{font-size:18px}
+.dL h1{font-size:76px}
+.dL .lede{font-size:21px}
+.dL h2{font-size:36px}
+}
+@media (min-width:1200px){
+.dL h1{font-size:88px}
+.dL .hero .lede{font-size:22px}
+.dL h2{font-size:42px}
+.dL .step::before{font-size:52px}
+.dL .step h3{font-size:21px}
+}
 
-  /* ---------- Method steps ---------- */
-  ol.method { padding: 0.5rem 0 0; margin: 2rem 0 0; counter-reset: step; list-style: none; position: relative; }
-  ol.method::before {
-    content: "";
-    position: absolute;
-    left: calc(1.05rem - 1px);
-    top: 0.5rem;
-    bottom: 2.5rem;
-    width: 2px;
-    background: linear-gradient(var(--rule) 85%, transparent);
-  }
-  ol.method > li { counter-increment: step; margin: 0 0 2.1rem; padding-left: 3.1rem; position: relative; }
-  ol.method > li::before {
-    content: counter(step);
-    position: absolute;
-    left: 0; top: 0.05rem;
-    width: 2.1rem; height: 2.1rem;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--accent), #0a5a54);
-    color: #f6fefc;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-weight: 800;
-    font-size: 0.95rem;
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 0 0 4px var(--bg), var(--shadow);
-  }
-  @media (prefers-color-scheme: dark) {
-    ol.method > li::before { background: linear-gradient(135deg, #2bb7a4, #0f766e); color: #06201d; }
-  }
-  ol.method > li > strong:first-child {
-    display: block;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-size: 1.12rem;
-    letter-spacing: -0.01em;
-    margin-bottom: 0.25rem;
-  }
+.dL{--sh:clamp(560px,158vw,660px)}
+.dL .scene{position:absolute;left:0;right:0;top:0;height:var(--sh);overflow:hidden;pointer-events:none;background:var(--bg) url(img/shaft-phone.webp) 50% 31%/cover no-repeat}
+.dL .scene canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .6s}
+.dL .scene.live canvas{opacity:1}
+@media (prefers-reduced-motion:reduce){.dL .scene canvas{transition:none}}
+@media (min-width:720px){.dL .scene{background-image:url(img/shaft-wide.webp);background-position:66% 40%}}
+@media (min-width:1200px){.dL .scene{background-position:72% 40%}}
+/* figure boxes: solid surfaces whose top edge catches the lamplight, as the shelves' edges do */
+.dL .ask .q,.dL .prompt,.dL .dg-search .bar,.dL .dg-lib .card,.dL .dg-trial .form{background:#10131a;border-color:#252a35;border-top-color:#4c5465}
+.dL .wrap{position:relative;z-index:1}
+.dL .hero h1{margin-top:calc(var(--sh) * .56)}
+@media (min-width:720px){
+.dL{--sh:700px}
+.dL .hero h1{margin-top:300px}
+}
+@media (min-width:1200px){
+.dL{--sh:760px}
+.dL .hero h1{margin:178px 0 34px;max-width:7.6em}
+/* the title, the lede and the line after the figure share one left edge; the figure runs the full width under the lede,
+   its three answers side by side, so neither column ends early */
+.dL .hero{grid-template-rows:auto auto auto auto}
+.dL .hero .lede{grid-column:1/3;grid-row:2;margin-bottom:0}
+.dL .hero .ask{grid-column:1/-1;grid-row:3;max-width:none;margin:44px 0 30px}
+.dL .hero .ask .q{max-width:560px}
+.dL .hero .ask ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}
+.dL .hero .then{grid-column:1/3;grid-row:4}
+/* the last step adds no space of its own before the next section: every section break is the same 136px */
+.dL .steps>.step:last-child{margin-bottom:0}
+}
 
-  /* ---------- Prompt block ---------- */
-  pre {
-    position: relative;
-    background: var(--code-bg);
-    border: 1px solid var(--rule);
-    border-radius: 12px;
-    padding: 2.4rem 1.2rem 1.1rem;
-    margin: 1.1rem 0;
-    overflow-x: auto;
-    font-size: 0.84rem;
-    line-height: 1.6;
-    white-space: pre-wrap;
-    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-    box-shadow: var(--shadow);
-  }
-  pre::before {
-    content: "A prompt to steal (fill in the brackets)";
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    padding: 0.45rem 1.2rem;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-size: 0.68rem;
-    font-weight: 800;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--gold);
-    border-bottom: 1px dashed var(--rule);
-  }
-  ul.helpers { margin: 0.6rem 0 0; padding-left: 1.2rem; }
-  ul.helpers li { margin: 0.35rem 0; }
-  .note { font-size: 0.92rem; color: var(--muted); }
-
-  /* ---------- Short list cards ---------- */
-  dl.list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
-    gap: 0.8rem;
-    margin: 1.6rem 0 0;
-  }
-  dl.list dt {
-    grid-column: 1 / -1;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-weight: 800;
-    font-size: 0.75rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin: 1.1rem 0 -0.2rem;
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
-  }
-  dl.list dt::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
-  dl.list dd {
-    margin: 0;
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    border-radius: 14px;
-    padding: 1rem 1.1rem;
-    box-shadow: var(--shadow);
-    transition: border-color 0.15s ease, translate 0.15s ease;
-  }
-  dl.list dd:hover { border-color: var(--accent); translate: 0 -2px; }
-  dl.list dd a {
-    display: block;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-weight: 700;
-    font-size: 1rem;
-    text-decoration: none;
-    margin-bottom: 0.3rem;
-  }
-  dl.list dd a::after { content: " ↗"; font-weight: 400; opacity: 0.55; font-size: 0.85em; }
-  dl.list dd span { display: block; font-size: 0.92rem; line-height: 1.55; color: var(--muted); }
-
-  /* ---------- Horizon panel ---------- */
-  .horizon {
-    margin-top: 1.6rem;
-    border: 1px solid transparent;
-    border-radius: 18px;
-    padding: 0.6rem 1.6rem;
-    background:
-      linear-gradient(var(--bg-card), var(--bg-card)) padding-box,
-      linear-gradient(135deg, var(--accent), var(--gold)) border-box;
-    box-shadow: var(--shadow);
-  }
-  .horizon em { color: var(--accent); }
-
-  /* ---------- Footer ---------- */
-  footer {
-    margin-top: 4.5rem;
-    padding-top: 2rem;
-    padding-bottom: 3.5rem;
-    text-align: center;
-    font-family: ui-sans-serif, system-ui, sans-serif;
-    font-size: 0.88rem;
-    color: var(--muted);
-  }
-  footer .mark { color: var(--accent); margin-bottom: 0.6rem; }
-  footer p { margin: 0.45rem 0; }
-  footer .rule {
-    display: flex; align-items: center; gap: 1rem; margin-bottom: 1.6rem;
-  }
-  footer .rule::before, footer .rule::after {
-    content: ""; flex: 1; height: 1px; background: var(--rule);
-  }
-  footer .rule svg { color: var(--gold); }
-
-  @media print {
-    body { background: #fff; font-size: 11pt; }
-    nav.toc, .shine { display: initial; }
-    h1 .shine { color: inherit; background: none; }
-    dl.list dd, pre, .horizon, nav.toc a { box-shadow: none; }
-  }
 </style>
 </head>
 <body>
-
-<header>
-  <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 19c-4.5-3-11-4-16-3v27c5-1 11.5 0 16 3 4.5-3 11-4 16-3V16c-5-1-11.5 0-16 3z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" style="color: var(--accent)"/><path d="M32 19v27" stroke="currentColor" stroke-width="4" stroke-linecap="round" style="color: var(--accent)"/></svg>
-  <span class="brand">Cassandra</span> · a project of The Muses
-</header>
-
+<div class="dL">
+<script>(function(r){if(!('IntersectionObserver'in window)||!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;r.classList.add('m');try{if(localStorage.getItem('cassandra-motion')==='off')r.classList.add('paused')}catch(e){}})(document.currentScript.parentNode)</script>
+<div class="scene" data-m aria-hidden="true"><canvas></canvas></div>
+<div class="wrap"><header class="mast"><a class="skip" href="#l-method">Skip to the steps</a><p class="brand"><b>Cassandra</b> <span>A free guide from The Muses</span></p><button type="button" class="pm">Pause motion</button></header></div>
+<div class="wrap">
 <main>
-  <h1>How to learn anything online, <span class="shine">free.</span></h1>
-  <p class="lede">This site used to be a directory of free learning resources. We retired it, happily, because the world stopped needing it. What you still need fits on one page. This is that page.</p>
-
-  <nav class="toc" aria-label="Contents">
-    <a href="#why">Why we stopped</a>
-    <a href="#method">The method</a>
-    <a href="#where">The short list</a>
-    <a href="#next">What's next</a>
-  </nav>
-
-  <div class="proverb">
-    <div class="fishline" aria-hidden="true">
-      <svg width="34" height="18" viewBox="0 0 34 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9c4-5.5 10-7.5 16-6 4.5 1.1 8 3.5 10.5 6C26 11.5 22.5 13.9 18 15 12 16.5 6 14.5 2 9Z"/><path d="M28.5 9 33 4.5v9L28.5 9Z"/><circle cx="8.5" cy="8" r="0.5" fill="currentColor"/></svg>
-    </div>
-    Give a person a fish and you feed them for a day.<br>
-    <strong>Teach a person to fish and you feed them for a lifetime.</strong>
-  </div>
-
-  <section id="why">
-    <p class="kicker">01 · The turn</p>
-    <h2>Why we stopped curating</h2>
-    <p class="opener">In 2019, when Cassandra began, finding good free learning material was genuinely hard. Resources were scattered, search results were cluttered with paid courses, and knowing which free option was worth your time took research most learners couldn't do. Cataloguing it all was a real service.</p>
-    <p>In 2026, discovery is solved. Search engines and free AI assistants answer <em>"where can I learn X for free?"</em> in seconds, in your own language, adjusted to your situation. A directory that volunteers update monthly can't compete with an assistant that builds you a study plan in one conversation, and a stale directory is worse than none: dead links and outdated picks mislead exactly the people with the least room for wasted effort.</p>
-    <p>So instead of handing you fish, this page teaches the method. It's short, because the method is genuinely simple now. That's the good news of this decade.</p>
-  </section>
-
-  <section id="method">
-    <p class="kicker">02 · Teach yourself to fish</p>
-    <h2>The method</h2>
-    <ol class="method">
-      <li>
-        <strong>Start with a goal, not a subject.</strong>
-        "Get hired as a junior web developer." "Pass the entrance exam." "Read English contracts with confidence." A goal tells you what to learn, what to skip, and when you're done. A subject ("learn coding") tells you none of that.
-      </li>
-      <li>
-        <strong>Have an AI assistant draft your plan.</strong>
-        The free tiers of modern assistants (Claude, ChatGPT, Gemini) are the closest thing to a personal academic advisor most people will ever get at no cost. Ask for a plan, not answers:
-        <pre>I want to [get hired as a junior web developer] within
-[12 months]. I can study [8] hours a week. My budget is $0.
-
-Build me a stage-by-stage study plan using only genuinely
-free resources: no trials, no paid certificates. Keep it
-realistic for my hours, and end every stage with something
-concrete I build that I could show an employer.
-
-Before you start, ask me questions to find out what I
-already know, and adjust the plan to fit.</pre>
-        Then keep using the assistant while you study:
-        <ul class="helpers">
-          <li>"Explain that again as if I've never programmed."</li>
-          <li>"Give me three different analogies for this."</li>
-          <li>"Quiz me on what I just read, one question at a time."</li>
-          <li>"Review this code / essay and tell me what a hiring manager would think."</li>
-        </ul>
-        <p class="note">One caution: assistants are sometimes confidently wrong, and they occasionally invent resources. Anchor whatever plan you get on the institutions in the list below. They're real, vetted and durable.</p>
-      </li>
-      <li>
-        <strong>Anchor on sources that are reliably free.</strong>
-        Not free-trial free or first-chapter free, but free as a mission. The short list below has been free for a decade or more and will very likely stay that way.
-      </li>
-      <li>
-        <strong>Make things, not notes.</strong>
-        Every few weeks, produce something that exists outside the course platform: a website, an analysis, a piece of writing, a recorded conversation. If your goal is a job, this becomes your portfolio, and in most fields a portfolio now outweighs a paid certificate.
-      </li>
-      <li>
-        <strong>Show your work.</strong>
-        Put projects somewhere public: GitHub for code, a simple blog or document for anything else. Public work compounds. It proves your skill, attracts feedback, and marks your progress when motivation dips.
-      </li>
-      <li>
-        <strong>Keep a schedule and find peers.</strong>
-        Consistency beats intensity: five hours a week for a year outperforms a heroic month followed by nothing. And learning alone is the hardest way to learn. The freeCodeCamp forum, subject subreddits, and Discord study groups are full of people at your level, and accountability is free too.
-      </li>
-      <li>
-        <strong>Know what "free" actually means.</strong>
-        Needing an account is fine. Paying for a certificate is optional, because the skill, demonstrated, is the credential. Anything with a countdown clock on it is marketing, not education. You should be able to learn the entire skill without entering a card number.
-      </li>
-    </ol>
-  </section>
-
-  <section id="where">
-    <p class="kicker">03 · The anchors</p>
-    <h2>Where to go: the short list</h2>
-    <p>Kept deliberately short. Each of these is free at its core, run by an institution or community with a track record, and broad enough to take you from beginner to genuinely skilled.</p>
-
-    <dl class="list">
-      <dt>Learn to code</dt>
-      <dd><a href="https://www.theodinproject.com/" rel="noopener">The Odin Project</a> <span>Full open-source path to web developer, project-driven, with an excellent community.</span></dd>
-      <dd><a href="https://www.freecodecamp.org/" rel="noopener">freeCodeCamp</a> <span>Thousands of hours of curriculum with free verified certifications, run by a nonprofit.</span></dd>
-      <dd><a href="https://cs50.harvard.edu/x/" rel="noopener">Harvard CS50x</a> <span>The best first computer science course in the world, free to take (the optional certificate costs money; skip it).</span></dd>
-
-      <dt>Go deeper in computer science</dt>
-      <dd><a href="https://ocw.mit.edu/" rel="noopener">MIT OpenCourseWare</a> <span>Real MIT courses, lectures and problem sets included, no account needed.</span></dd>
-      <dd><a href="https://teachyourselfcs.com/" rel="noopener">Teach Yourself CS</a> <span>One honest page mapping a full CS education from free and library materials.</span></dd>
-
-      <dt>Math &amp; science</dt>
-      <dd><a href="https://www.khanacademy.org/" rel="noopener">Khan Academy</a> <span>Arithmetic through calculus, statistics and sciences, with practice built in. A nonprofit, free forever by charter.</span></dd>
-      <dd><a href="https://openstax.org/" rel="noopener">OpenStax</a> <span>Peer-reviewed university textbooks from Rice University, free to read and download.</span></dd>
-
-      <dt>Data</dt>
-      <dd><a href="https://www.kaggle.com/learn" rel="noopener">Kaggle Learn</a> <span>Short practical courses in Python, SQL and machine learning, with real datasets (account required).</span></dd>
-
-      <dt>English</dt>
-      <dd><a href="https://www.bbc.co.uk/learningenglish/" rel="noopener">BBC Learning English</a> <span>Daily lessons at every level, from one of the most trusted names in broadcasting.</span></dd>
-      <dd><a href="https://learningenglish.voanews.com/" rel="noopener">VOA Learning English</a> <span>News read slowly in graded English; ideal daily listening practice.</span></dd>
-
-      <dt>Reference &amp; books</dt>
-      <dd><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" rel="noopener">MDN Web Docs</a> <span>The web's own manual, with a structured learning track.</span></dd>
-      <dd><a href="https://www.gutenberg.org/" rel="noopener">Project Gutenberg</a> <span>75,000+ free books, and a reminder that your public library card gets you even more online.</span></dd>
-    </dl>
-  </section>
-
-  <section id="next">
-    <p class="kicker">04 · The horizon</p>
-    <h2>What's still missing</h2>
-    <div class="horizon">
-      <p>Everything above shares one limitation: it teaches every learner the same material, in the same order, at the same pace. A good human tutor doesn't work that way. They figure out what you already know, notice the exact moment you get lost, back up, re-explain, and push you when you're ready. Decades of research say this is the most effective way humans learn. In the most famous study, tutored students performed around two standard deviations better than classroom students.</p>
-      <p>Software that does this is called <em>adaptive learning</em>, and it exists, but the capable versions are mostly paid products, narrow in subject, or pilots that never reach the people who need them. Rich students are beginning to get software tutors. Everyone else gets static content.</p>
-      <p>That is the gap The Muses is working on next: adaptive learning that is freely and widely available. It's a harder problem than a directory, which is exactly why it's worth our effort, and why this page is all the directory we'll ever maintain again.</p>
-      <p>You can follow that work, suggest fixes to this page, or translate it, on <a href="https://github.com/the-muses-ltd/Cassandra" rel="noopener">GitHub</a>.</p>
-    </div>
-  </section>
+<section class="hero g" aria-labelledby="l-title">
+<h1 id="l-title">How to find free&nbsp;ways to learn&nbsp;anything</h1>
+<p class="lede">Cassandra started in 2019 as a directory of free courses. We stopped keeping it, because better ways to find them now exist.</p>
+<figure class="ask" data-m style="--P:14s;--t0:1.70s"><p class="lb">Ask</p><p class="q"><span class="w" style="--d:0.00s">Free</span> <span class="w" style="--d:0.11s">university</span> <span class="w" style="--d:0.22s">courses</span> <span class="w" style="--d:0.33s">in</span> <span class="w" style="--d:0.44s">statistics,</span> <span class="w" style="--d:0.55s">with</span> <span class="w" style="--d:0.66s">links</span></p><p class="lb">Then check each answer</p><ol><li class="fade" style="--d:1.15s"><i class="f" style="--d:2.45s" aria-hidden="true"></i><span class="tx"><span class="nm"><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/">18.05 Introduction to Probability and Statistics</a></span><span class="by">MIT OpenCourseWare · free</span></span><span class="vd fade" style="--d:2.45s">keep</span></li><li class="fade" style="--d:1.47s"><i class="f" style="--d:2.95s" aria-hidden="true"></i><span class="tx"><span class="nm"><a href="https://www.edx.org/learn/statistics/the-georgia-institute-of-technology-probability-and-statistics-iii-a-gentle-introduction-to-statistics">Probability and Statistics III</a></span><span class="by">Georgia Tech on edX · free to audit, for a time</span></span><span class="vd fade" style="--d:2.95s">keep</span></li><li class="fade drop" style="--d:1.79s"><i class="o" aria-hidden="true"></i><span class="tx"><span class="nm"><span class="strike dim" style="--d:3.45s">Coursera Plus</span></span><span class="by">Coursera · 7-day free trial</span></span><span class="vd fade" style="--d:3.45s">drop</span></li></ol><figcaption>Ask for named courses with links, then open each one. The last answer here is a free trial, so it goes.</figcaption></figure>
+<p class="then">This page shows you how to use them: <a href="#l-method">five steps</a> that work for any subject, then <a href="#l-where">the places to look first</a>.</p>
+</section>
+<section class="sec g" id="l-method" aria-labelledby="l-method-h">
+<h2 id="l-method-h">How to find it yourself</h2>
+<ol class="steps"><li class="step" id="l-step-1"><h3>Ask a free AI assistant</h3><p>Say what you want to learn and where you are starting from. Add how much time you have, then ask for free courses from named universities or other non-profits, with a link to each.</p><p><a href="https://chatgpt.com/pricing">ChatGPT</a>, <a href="https://claude.com/pricing">Claude</a>, <a href="https://gemini.google/subscriptions/">Gemini</a> and <a href="https://copilot.microsoft.com/">Microsoft Copilot</a> all have free plans.</p><div class="side"><figure class="prompt" data-m style="--P:12s;--t0:2.10s"><figcaption>Change the words in brackets to suit you</figcaption><p><span class="w" style="--i:0">I</span> <span class="w" style="--i:1">want</span> <span class="w" style="--i:2">to</span> <span class="w" style="--i:3">learn</span> <span class="blank w" style="--i:4">[statistics]</span> <span class="w" style="--i:5">from</span> <span class="w" style="--i:6">scratch,</span> <span class="w" style="--i:7">in</span> <span class="blank w" style="--i:8">[three hours]</span> <span class="w" style="--i:9">a</span> <span class="w" style="--i:10">week.</span></p><p><span class="w" style="--i:11">Suggest</span> <span class="w" style="--i:12">free</span> <span class="w" style="--i:13">courses</span> <span class="w" style="--i:14">from</span> <span class="w" style="--i:15">universities</span> <span class="w" style="--i:16">or</span> <span class="w" style="--i:17">other</span> <span class="w" style="--i:18">non-profits,</span> <span class="w" style="--i:19">with</span> <span class="w" style="--i:20">a</span> <span class="w" style="--i:21">link</span> <span class="w" style="--i:22">to</span> <span class="w" style="--i:23">each.</span></p><p><span class="w" style="--i:24">Tell</span> <span class="w" style="--i:25">me</span> <span class="w" style="--i:26">if</span> <span class="w" style="--i:27">any</span> <span class="w" style="--i:28">part</span> <span class="w" style="--i:29">costs</span> <span class="w" style="--i:30">money.</span></p></figure></div></li><li class="step" id="l-step-2"><h3>Open every link it gives you</h3><p>Assistants make mistakes. <a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth">OpenAI’s help page</a> lists “references to non-existent sources” among them.</p><p>Keep a course only if its page opens on the website of the place named, and says what is free.</p><div class="side"><div class="dg dg-check" data-m style="--P:9s;--t0:1.80s" role="img" aria-label="Diagram. Checking the link to MIT course 18.05: it opens on MIT’s own site and it says the course is free, so you keep it."><p class="url fade" style="--d:0.10s">ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022</p><div class="r"><i class="f" style="--d:0.60s"></i><span class="fade" style="--d:0.60s">it opens on MIT’s own site</span></div><div class="r"><i class="f" style="--d:1.10s"></i><span class="fade" style="--d:1.10s">it says the course is free</span></div><p class="vd fade" style="--d:1.75s">keep</p></div></div></li><li class="step" id="l-step-3"><h3>Search one site at a time</h3><p>Then search the web yourself. Two operators from <a href="https://support.google.com/websearch/answer/2466433">Google’s help page</a> narrow it down.</p><p>Put <code>site:</code> in front of a web address to search only that site. For example, <code>site:ocw.mit.edu statistics</code> searches MIT OpenCourseWare alone.</p><p>Add <code>filetype:pdf</code> to find only PDF documents, such as lecture notes. For example, <code>statistics lecture notes filetype:pdf</code>.</p><div class="side"><div class="dg dg-search" data-m style="--P:9s;--t0:1.80s" role="img" aria-label="Diagram. A search for site:ocw.mit.edu statistics returns only pages from ocw.mit.edu: courses 18.05, 18.443 and 1.151."><p class="bar"><span class="w" style="--d:0.10s">site:ocw.mit.edu</span> <span class="w" style="--d:0.35s">statistics</span></p><ul><li class="fade" style="--d:0.85s"><b>ocw.mit.edu</b> › courses › 18-05-introduction-to-probability-and-statistics</li><li class="fade" style="--d:1.15s"><b>ocw.mit.edu</b> › courses › 18-443-statistics-for-applications</li><li class="fade" style="--d:1.45s"><b>ocw.mit.edu</b> › courses › 1-151-probability-and-statistics-in-engineering</li></ul></div></div></li><li class="step" id="l-step-4"><h3>Ask your library</h3><p>A library card can open more than the shelves. Thousands of public libraries lend ebooks and audiobooks free through the <a href="https://libbyapp.com/">Libby</a> app, and some pay for films and courses too.</p><p>Search your library’s website for Libby or Kanopy, or ask at the desk what your card includes.</p><div class="side"><div class="dg dg-lib" data-m style="--P:9s;--t0:1.95s" role="img" aria-label="Diagram. A library card opens Libby for ebooks and audiobooks, Kanopy for films and educational videos and, at some libraries, LinkedIn Learning for courses."><div class="card"><span>Library card</span><span class="bc"><i class="f" style="--d:0.25s"></i><i></i><i class="f" style="--d:0.32s"></i><i class="f" style="--d:0.35s"></i><i></i><i class="f" style="--d:0.43s"></i><i></i><i></i><i class="f" style="--d:0.53s"></i><i class="f" style="--d:0.57s"></i><i></i><i class="f" style="--d:0.64s"></i><i class="f" style="--d:0.67s"></i><i></i></span></div><ul><li class="fade" style="--d:0.95s"><b>Libby</b> ebooks and audiobooks</li><li class="fade" style="--d:1.28s"><b>Kanopy</b> films and educational videos</li><li class="fade" style="--d:1.61s"><b>LinkedIn Learning</b> courses, at some libraries</li></ul></div></div></li><li class="step" id="l-step-5"><h3>Tell free from a free trial</h3><p>Free courses do not need your card details. If a sign-up form asks for them, you are starting a trial or a purchase. <a href="https://www.coursera.org/courseraplus">Coursera Plus</a>, for example, starts with a 7-day free trial, then charges you until you cancel.</p><p>On Coursera and edX, look for the free option by name. Coursera calls it <a href="https://www.coursera.support/s/article/learner-000001306?language=en_US">Preview</a>; edX calls it <a href="https://www.edx.org/resources/how-to-audit-an-edx-class">Audit</a>.</p><div class="side"><div class="dg dg-trial" data-m style="--P:9s;--t0:1.80s" role="img" aria-label="Diagram. Two sign-up forms. The free one asks only for an email address. The trial also asks for a card number; its button says Start 7-day free trial, and then you are charged until you cancel."><div class="form"><p class="fl">Free</p><p class="fld">Email<span class="box"></span></p><p class="btn">Start learning</p></div><div class="form"><p class="fl">Trial</p><p class="fld">Email<span class="box"></span></p><p class="fld card fade" style="--d:0.95s">Card number<span class="box"></span></p><p class="btn">Start 7-day free trial</p><p class="note fade" style="--d:1.50s">then charged until you cancel</p></div></div></div></li></ol>
+</section>
+<section class="sec g" id="l-where" aria-labelledby="l-where-h">
+<h2 id="l-where-h">Where to look first</h2>
+<p class="intro">These are the reasons we stopped keeping a directory. Each says on its own site what is free, and we link to that page.</p>
+<div class="places"><div class="ph" aria-hidden="true"><span>Where</span><span class="phc"><span>Good for</span><span>What is free</span><span>The catch</span></span></div><ul><li class="place"><h3>Free AI assistants</h3><dl><dt>Good for</dt><dd>Turning “I want to learn this” into a list of named courses, and explaining the part you are stuck on.</dd><dt>What is free</dt><dd>The free plans of <a href="https://chatgpt.com/pricing">ChatGPT</a>, <a href="https://claude.com/pricing">Claude</a>, <a href="https://gemini.google/subscriptions/">Gemini</a> and <a href="https://copilot.microsoft.com/">Microsoft Copilot</a>.</dd><dt>The catch</dt><dd>Free plans have usage limits, and answers can be <a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth">wrong</a>.</dd></dl></li><li class="place"><h3>Search engines</h3><dl><dt>Good for</dt><dd>Going straight to course pages and lecture notes, with operators such as <code>site:</code>.</dd><dt>What is free</dt><dd>All of it.</dd><dt>The catch</dt><dd>Free and paid courses come up together, so you still need step 5.</dd></dl></li><li class="place"><h3><a href="https://www.khanacademy.org/">Khan Academy</a></h3><dl><dt>Good for</dt><dd>Maths from the first years of school to college, plus science, computing, economics and test prep.</dd><dt>What is free</dt><dd>Everything except the AI tutor. Khan Academy is a non-profit, and its <a href="https://support.khanacademy.org/hc/en-us">stated mission</a> is free education for anyone, anywhere.</dd><dt>The catch</dt><dd>The AI tutor, Khanmigo, costs learners <a href="https://www.khanmigo.ai/pricing">$4 a month</a>.</dd></dl></li><li class="place"><h3><a href="https://www.freecodecamp.org/">freeCodeCamp</a></h3><dl><dt>Good for</dt><dd>Learning to code from zero: web development, Python and databases, plus English for developers.</dd><dt>What is free</dt><dd>Everything, <a href="https://www.freecodecamp.org/">including the certifications</a>.</dd><dt>The catch</dt><dd>It is self-paced, and its own FAQ says job-ready skills may take several years of practice.</dd></dl></li><li class="place"><h3><a href="https://www.theodinproject.com/">The Odin Project</a></h3><dl><dt>Good for</dt><dd>Web development, learned by building projects, in JavaScript or Ruby on Rails.</dd><dt>What is free</dt><dd>All of it. The curriculum is <a href="https://www.theodinproject.com/faq">open source and run by volunteers</a>.</dd><dt>The catch</dt><dd>No certificate, and no estimate of how long it takes: its FAQ says there is “no good way” to know.</dd></dl></li><li class="place"><h3><a href="https://ocw.mit.edu/">MIT OpenCourseWare</a></h3><dl><dt>Good for</dt><dd>University material from more than 2,500 MIT courses: lecture notes and problem sets, and video lectures for some.</dd><dt>What is free</dt><dd>All of it, with <a href="https://ocw.mit.edu/about/">no account and no start or end dates</a>.</dd><dt>The catch</dt><dd>MIT gives no credit or certificate for it.</dd></dl></li><li class="place"><h3><a href="https://www.open.edu/openlearn/">OpenLearn</a></h3><dl><dt>Good for</dt><dd>Short introductions to subjects taught at the Open University.</dd><dt>What is free</dt><dd>Its courses, and a statement of participation when you finish one.</dd><dt>The catch</dt><dd>They carry no university credit.</dd></dl></li><li class="place"><h3><a href="https://www.youtube.com/">YouTube</a></h3><dl><dt>Good for</dt><dd>Lectures and worked examples. <a href="https://www.youtube.com/@mitocw">MIT OpenCourseWare</a> alone has more than 8,000 videos there.</dd><dt>What is free</dt><dd>Watching, with adverts. <a href="https://support.google.com/youtube/answer/6308116">YouTube Premium</a>, which removes them, is paid.</dd><dt>The catch</dt><dd>Check who made a video before you rely on it.</dd></dl></li><li class="place"><h3><a href="https://www.coursera.org/">Coursera</a></h3><dl><dt>Good for</dt><dd>Courses from universities and companies, in modules with graded work.</dd><dt>What is free</dt><dd>“Preview” on most courses: the first module, graded work included. <a href="https://www.coursera.support/s/article/learner-000001306?language=en_US">A few courses</a> are free in full, without a certificate.</dd><dt>The catch</dt><dd>The later modules and every certificate cost money. Financial aid is available on most courses.</dd></dl></li><li class="place"><h3><a href="https://www.edx.org/">edX</a></h3><dl><dt>Good for</dt><dd>University courses, such as <a href="https://www.edx.org/learn/statistics/the-georgia-institute-of-technology-probability-and-statistics-iii-a-gentle-introduction-to-statistics">Georgia Tech’s statistics series</a>.</dd><dt>What is free</dt><dd><a href="https://www.edx.org/resources/how-to-audit-an-edx-class">Auditing</a> most courses: the course materials, for a limited time.</dd><dt>The catch</dt><dd>No graded work or certificate while you audit, and access ends on a date each course sets.</dd></dl></li><li class="place"><h3>Libraries</h3><dl><dt>Good for</dt><dd>Ebooks, audiobooks and films, and at some libraries, online courses.</dd><dt>What is free</dt><dd>All of it, with a library card, through apps such as <a href="https://www.overdrive.com/apps/libby">Libby</a> and <a href="https://www.kanopy.com/">Kanopy</a>.</dd><dt>The catch</dt><dd>Each library chooses what it pays for. Some include <a href="https://business.linkedin.com/learn/for-libraries">LinkedIn Learning</a>, so check yours.</dd></dl></li><li class="place"><h3>Communities</h3><dl><dt>Good for</dt><dd>Getting unstuck, and learning alongside other people.</dd><dt>What is free</dt><dd>Joining, for example the <a href="https://forum.freecodecamp.org/">freeCodeCamp forum</a> or <a href="https://www.theodinproject.com/community">The Odin Project’s Discord</a>.</dd><dt>The catch</dt><dd>Answers come from volunteers and other learners, so check them too.</dd></dl></li></ul></div>
+</section>
+<section class="sec g about" aria-labelledby="l-about-h">
+<h2 id="l-about-h">About Cassandra</h2>
+<p>Cassandra is made by <a href="https://the-muses.org">The Muses</a>, a non-profit that makes open-source education for everyone. If a link here is broken or a fact is wrong, <a href="https://github.com/the-muses-ltd/Cassandra/issues">tell us on GitHub</a>.</p>
+</section>
 </main>
-
-<footer>
-  <div class="rule" aria-hidden="true">
-    <svg width="26" height="14" viewBox="0 0 34 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9c4-5.5 10-7.5 16-6 4.5 1.1 8 3.5 10.5 6C26 11.5 22.5 13.9 18 15 12 16.5 6 14.5 2 9Z"/><path d="M28.5 9 33 4.5v9L28.5 9Z"/></svg>
-  </div>
-  <p><strong>Cassandra</strong>, by <a href="https://github.com/the-muses-ltd" rel="noopener">The Muses</a>. Free access to education for all.</p>
-  <p>This page is a single HTML file. No cookies, no tracking, no build step, no dependencies.<br>Copy it, translate it, print it, pass it on. <a href="https://github.com/the-muses-ltd/Cassandra/blob/master/LICENSE" rel="noopener">MIT licensed</a>.</p>
-</footer>
-
+<footer><p>You may copy or translate this page under its <a href="https://github.com/the-muses-ltd/Cassandra/blob/master/LICENSE">MIT licence</a>.</p></footer>
+</div>
+<script>(function(r){if(!r.classList.contains('m'))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('run',e.isIntersecting)})});[].forEach.call(r.querySelectorAll('[data-m]'),function(el){io.observe(el)});var b=r.querySelector('.pm');function label(){b.textContent=r.classList.contains('paused')?'Play motion':'Pause motion'}label();b.addEventListener('click',function(){var p=!r.classList.contains('paused');r.classList.toggle('paused',p);label();try{localStorage.setItem('cassandra-motion',p?'off':'on')}catch(e){}})})(document.currentScript.parentNode)</script>
+<script>(function(r){
+var sc=r.querySelector('.scene'),cv=sc&&sc.querySelector('canvas');if(!cv)return;
+var gl;try{gl=cv.getContext('webgl',{antialias:false,alpha:false,depth:false,stencil:false,preserveDrawingBuffer:false})}catch(e){}
+if(!gl||!gl.getExtension('OES_standard_derivatives'))return;
+var hp=gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER,gl.HIGH_FLOAT);if(!hp||hp.precision<20)return;
+var FRAG="#extension GL_OES_standard_derivatives : enable\nprecision highp float;\n#define NBOOKS 13.0\n#define LSIG 0.8\n#define SHEENCAP 0.04\n#define TOPK 1.0\n#define FOGD 0.25\n#define FOG0 1.2\n#define LPOW 10.0\n#define LR0 0.5\n#define G1 0.10\n#define G2 0.007\n#define CPOW 2.6\n#define NLAMPLEV 8\n#define WARM0 0.015\n#define WARM1 0.14\n#define AMBK 2.2\n#define G2R 0.24\n#define NEARK 0.14\n#define NEART 2.5\nuniform vec2 uRes;\nuniform vec2 uVP;\nuniform float uF;\nuniform float uCamY;\nuniform vec2 uCamXZ;\nuniform float uRoll;\nuniform vec4 uTop;\nuniform vec4 uBot;\nuniform vec4 uSide;\nuniform vec4 uScrim;\nuniform vec2 uScrimF;\nuniform vec4 uScrim2;\nuniform vec2 uScrimF2;\nuniform float uExpo;\n#define PI 3.14159265\nconst float AI = 1.0;\n#ifndef AOW\n#define AOW 1.18\n#endif\n#ifndef LHV\n#define LHV 2.0\n#endif\nconst float RW = 0.06;\nconst float AO = AOW;\nconst float LH = LHV;\nconst float TS = 0.16;\nconst float RH = 0.28;\nconst float LY = 1.25;\nconst float LR = 0.95;\nconst float HALF = AOW * 0.57735;\nconst float RC = 0.027;\nconst float GH = LHV - 0.16;\nconst float NB = NBOOKS;\nconst float SLOT = (2.0 * HALF - 0.08) / NBOOKS;\nconst float ROWH = (GH - 0.10 - 0.08) / 5.0;\nconst vec3 LAMP = vec3(1.0, 0.95, 0.88);\nconst vec3 HALO = vec3(1.0, 0.60, 0.26);\nconst vec3 CORE = vec3(1.0, 0.86, 0.66);\nconst vec3 AMB = vec3(AMBK * 0.020, AMBK * 0.025, AMBK * 0.036);\nconst vec3 FOG = vec3(0.00335, 0.00402, 0.00561);\nconst vec3 BG = vec3(11.0, 13.0, 17.0) / 255.0;\nconst vec2 N0 = vec2(1.0, 0.0);\nconst vec2 N1 = vec2(0.5, 0.8660254);\nconst vec2 N2 = vec2(-0.5, 0.8660254);\nfloat hexd(vec2 p) { return max(max(abs(dot(p, N0)), abs(dot(p, N1))), abs(dot(p, N2))); }\nvoid axisExit(vec2 o, vec2 d, vec2 n, float R, inout float tb, inout vec2 nb) {\nfloat dd = dot(d, n);\nif (abs(dd) > 1e-7) {\nfloat s = sign(dd);\nfloat t = (s * R - dot(o, n)) / dd;\nif (t < tb) { tb = t; nb = s * n; }\n}\n}\nfloat hexExit(vec2 o, vec2 d, float R, out vec2 nOut) {\nfloat t = 1e9; nOut = N0;\naxisExit(o, d, N0, R, t, nOut);\naxisExit(o, d, N1, R, t, nOut);\naxisExit(o, d, N2, R, t, nOut);\nreturn t;\n}\nfloat hash12(vec2 p) { vec3 p3 = fract(vec3(p.xyx) * 0.1031); p3 += dot(p3, p3.yzx + 33.33); return fract((p3.x + p3.y) * p3.z); }\nvec3 lampPos(float g, float side) {\nfloat a = radians(30.0) + mod(g, 3.0) * radians(60.0) + side * PI;\nreturn vec3(cos(a) * LR, -g * LH + LY, sin(a) * LR);\n}\nfloat fogT(float t) { return exp(-FOGD * max(t - FOG0, 0.0)); }\nvoid trace(vec3 o, vec3 d, out float t, out float kind, out vec3 n, out float lev, out vec2 uv, out vec2 fn) {\nt = 1e9; kind = 0.0; n = vec3(0.0, 1.0, 0.0); lev = 0.0; uv = vec2(0.0); fn = N0;\nvec2 f1;\nfloat t1 = hexExit(o.xz, d.xz, AI, f1);\nif (t1 > 80.0) return;\nvec3 p1 = o + t1 * d;\nfloat q = (-p1.y + RH) / LH;\nfloat k = floor(q);\nif (q - k < (RH + TS) / LH) {\nt = t1; kind = 1.0; n = vec3(-f1.x, 0.0, -f1.y); lev = k; fn = f1;\nuv = vec2(dot(p1.xz, vec2(-f1.y, f1.x)), p1.y + k * LH);\nreturn;\n}\nfloat g = k + 1.0;\nfloat yf = -g * LH;\nlev = g;\nfloat tr = (yf + RH - o.y) / d.y;\nvec3 pr = o + tr * d;\nif (hexd(pr.xz) < AI + RW) { t = tr; kind = 2.0; uv = pr.xz; return; }\nfloat tf = (yf - o.y) / d.y;\nvec3 pf = o + tf * d;\nif (hexd(pf.xz) < AO) { t = tf; kind = 3.0; uv = pf.xz; return; }\nvec2 fw;\nfloat tw = hexExit(o.xz, d.xz, AO, fw);\nvec3 pw = o + tw * d;\nt = tw; kind = 4.0; n = vec3(-fw.x, 0.0, -fw.y); fn = fw;\nuv = vec2(dot(pw.xz, vec2(-fw.y, fw.x)), pw.y - yf);\n}\nfloat sstep(float e, float x, float w) { return smoothstep(e - w, e + w, x); }\nvec3 wallAlbedo(vec2 uv, vec2 aa, float g, float face, out float tilt, out float sheen, out float occ) {\nfloat s = uv.x, v = uv.y;\ntilt = 0.0; sheen = 0.0; occ = 1.0;\nfloat door = (face == 1.0 || face == 4.0) ? 1.0 : 0.0;\nvec3 col;\nif (door > 0.5) {\nvec3 wall = vec3(0.030, 0.032, 0.038);\nfloat inO = (1.0 - sstep(0.42 * HALF, abs(s), aa.x)) * (1.0 - sstep(0.80 * GH, v, aa.y));\nfloat jamb = (1.0 - sstep(0.42 * HALF + 0.045, abs(s), aa.x)) * (1.0 - sstep(0.80 * GH + 0.05, v, aa.y)) - inO;\nvec3 opening = vec3(0.004, 0.0045, 0.006);\ncol = mix(wall, vec3(0.085, 0.088, 0.096), clamp(jamb, 0.0, 1.0));\ncol = mix(col, opening, inO);\nsheen = 0.15 * jamb;\nreturn col;\n}\nfloat post = sstep(HALF - 0.04, abs(s), aa.x);\nfloat plinth = 1.0 - sstep(0.10, v, aa.y);\nfloat corn = sstep(GH - 0.08, v, aa.y);\nfloat vr0 = (v - 0.10) / ROWH;\nfloat r = floor(vr0);\nfloat vr = (vr0 - r) * ROWH;\nfloat board = 1.0 - sstep(0.030, vr, aa.y);\nfloat lip = sstep(0.018, vr, aa.y) * board;\nfloat x = (s + HALF - 0.04) / SLOT;\nfloat i = floor(x);\nfloat xs = x - i;\nfloat ax = aa.x / SLOT;\nvec2 seed0 = vec2(i + 31.0 * r, face + 7.0 * mod(g, 3.0));\nfloat twin = step(hash12(seed0 + 61.0), 0.24);\nfloat side = step(0.5, xs) * twin;\nfloat xl = mix(xs, fract(xs * 2.0), twin);\nfloat axs = ax * (1.0 + twin);\nvec2 seed = seed0 + vec2(side * 13.0, 0.0);\nfloat h1 = hash12(seed), h2 = hash12(seed + 3.7), h3 = hash12(seed + 9.1), h4 = hash12(seed + 17.3), h5 = hash12(seed + 23.9);\nfloat hb = 0.030 + (ROWH - 0.030) * (0.54 + 0.42 * h3);\nfloat rel = clamp((vr - 0.030) / (hb - 0.030), 0.0, 1.0);\nfloat arel = aa.y / max(hb - 0.030, 0.05);\nfloat lean = hash12(seed + 71.0) < 0.16 ? (hash12(seed + 72.0) - 0.5) * 0.40 : 0.0;\nfloat wf = min(0.72 + 0.25 * h1, 0.97 - abs(lean));\nfloat x0 = max(0.0, -lean) + (0.97 - wf - abs(lean)) * h2;\nfloat xsh = xl - lean * rel;\nfloat inB = sstep(x0, xsh, axs) * (1.0 - sstep(x0 + wf, xsh, axs));\ninB *= 1.0 - sstep(hb, vr, aa.y);\ninB *= step(h4, 0.95);\nvec3 tone = h5 < 0.44 ? vec3(0.020, 0.022, 0.029) : (h5 < 0.91 ? vec3(0.050, 0.058, 0.072) : vec3(0.15, 0.145, 0.134));\ntone *= 0.86 + 0.28 * hash12(seed + 41.0);\nfloat pale = step(0.91, h5);\nfloat det = 1.0 - smoothstep(0.03, 0.09, arel);\nfloat xb = clamp((xsh - x0) / wf, 0.0, 1.0);\nfloat axb = axs / wf;\nfloat cords = (sstep(0.10, rel, arel) - sstep(0.135, rel, arel)) + (sstep(0.85, rel, arel) - sstep(0.885, rel, arel));\nfloat label = (sstep(0.60, rel, arel) - sstep(0.75, rel, arel)) * (sstep(0.18, xb, axb) - sstep(0.82, xb, axb)) * step(0.45, hash12(seed + 5.5));\nvec3 lit = mix(tone * 1.32 + 0.003, tone * 0.72, pale);\nvec3 lab = mix(tone * 1.42 + 0.004, tone * 0.68, pale);\ntone = mix(tone, lit, cords * det);\ntone = mix(tone, lab, label * det);\nfloat round_ = (0.46 + 0.54 * sin(PI * xb)) * (1.0 - 0.28 * smoothstep(0.62, 1.0, vr / ROWH));\nvec3 back = vec3(0.006, 0.007, 0.009);\ncol = mix(back, tone * round_, inB);\ntilt = ((xb - 0.5) * 1.1 + lean * 1.5) * inB;\nsheen = (0.05 + 0.06 * cords * det) * inB;\nocc = mix(0.55 + 0.45 * smoothstep(0.03, 0.2, vr), 1.0, inB);\nvec3 boardCol = mix(vec3(0.024, 0.026, 0.031), vec3(0.07, 0.072, 0.078), lip);\ncol = mix(col, boardCol, board);\nsheen = mix(sheen, 0.06 * lip, board);\ncol = mix(col, vec3(0.022, 0.024, 0.029), max(plinth, corn));\ncol = mix(col, vec3(0.034, 0.036, 0.043), post);\ntilt *= 1.0 - post;\nreturn col;\n}\nvec3 lampLight(vec3 L, vec3 p, vec3 n, vec3 vdir, float ks, float shin, out vec3 spec) {\nvec3 dv = L - p;\nfloat r2 = dot(dv, dv);\nvec3 l = dv * inversesqrt(r2);\nfloat ndl = max(dot(n, l), 0.0);\nfloat att = LPOW / (1.0 + r2 / (LR0 * LR0)) * exp(-r2 / (LSIG * LSIG));\nvec3 hue = LAMP;\nvec3 hv = normalize(l + vdir);\nspec = hue * att * ks * pow(max(dot(n, hv), 0.0), shin);\nreturn hue * att * ndl;\n}\nvec3 render(vec2 px, float lk) {\nvec2 c = (px - uVP) / uF;\nvec3 rd = normalize(vec3(c.x, -1.0, -c.y));\nfloat cr = cos(uRoll), sr = sin(uRoll);\nrd.xz = mat2(cr, -sr, sr, cr) * rd.xz;\nvec3 ro = vec3(uCamXZ.x, uCamY, uCamXZ.y);\nfloat t, kind, lev; vec3 n; vec2 uv, fn;\ntrace(ro, rd, t, kind, n, lev, uv, fn);\nvec2 aa = fwidth(uv) * 0.75;\nvec3 col = vec3(0.0);\nvec3 p = ro + t * rd;\nvec3 vdir = -rd;\nif (kind > 0.5) {\nvec3 alb; float sheen = 0.0, tilt = 0.0, occ = 1.0;\nvec3 nn = n;\nfloat face = mod(floor(atan(fn.y, fn.x) / (PI / 3.0) + 0.5) + 6.0, 6.0);\nfloat g0 = lev, g1 = lev;\nif (kind < 1.5) {\nfloat v = uv.y;\nfloat cap = sstep(RH - 0.035, v, aa.y);\nfloat slab = 1.0 - sstep(0.0, v, aa.y);\nfloat bx = uv.x / 0.42 + 0.5 * floor(v / 0.14 + 7.0);\nfloat bi = floor(bx);\nfloat joint = 1.0 - sstep(0.012, abs(bx - bi - 0.5) - 0.488 + 0.012, aa.x / 0.42 + 0.002);\nvec3 stone = vec3(0.030, 0.032, 0.037) * (0.80 + 0.40 * hash12(vec2(bi, mod(lev, 3.0) + 3.0 * floor(v / 0.14 + 7.0))));\nstone *= 1.0 - 0.45 * joint;\nalb = mix(stone, vec3(0.085, 0.086, 0.09) * TOPK, cap);\nalb = mix(alb, vec3(0.014, 0.015, 0.019), slab);\nnn = normalize(mix(n, vec3(0.0, 1.0, 0.0), 0.75 * cap));\nsheen = SHEENCAP * cap;\ng0 = lev; g1 = lev + 1.0;\nocc = 0.85 + 0.15 * smoothstep(-TS, RH, v);\n} else if (kind < 2.5) {\nalb = vec3(0.075, 0.076, 0.08) * TOPK; sheen = SHEENCAP;\n} else if (kind < 3.5) {\nfloat hd = hexd(uv);\nalb = vec3(0.026, 0.028, 0.033) * (0.9 + 0.2 * hash12(floor(uv * 6.0)));\nocc = 0.55 + 0.45 * smoothstep(0.0, 0.16, AO - hd);\nocc *= 0.7 + 0.3 * smoothstep(0.0, 0.10, hd - AI - RW);\n} else {\nalb = wallAlbedo(uv, aa, lev, face, tilt, sheen, occ);\nvec2 tng = vec2(-fn.y, fn.x);\nnn = normalize(n + vec3(tng.x, 0.0, tng.y) * tilt);\nocc *= 0.75 + 0.25 * smoothstep(0.0, 0.35, uv.y);\n}\nvec3 dif = AMB * occ;\nvec3 sp = vec3(0.0), s1;\nfor (int j = 0; j < 2; j++) {\nfloat g = j == 0 ? g0 : g1;\nif (j == 1 && g1 == g0) break;\ndif += lampLight(lampPos(g, 0.0), p, nn, vdir, sheen, 18.0, s1) * occ; sp += s1;\ndif += lampLight(lampPos(g, 1.0), p, nn, vdir, sheen, 18.0, s1) * occ; sp += s1;\n}\ncol = alb * dif + sp;\nfloat lumS = dot(col, vec3(0.2126, 0.7152, 0.0722));\ncol *= mix(vec3(0.88, 0.94, 1.08), vec3(1.22, 0.93, 0.58), smoothstep(WARM0, WARM1, lumS));\ncol *= mix(NEARK, 1.0, smoothstep(0.5, NEART, t));\nfloat tr = fogT(t);\nfloat lum = dot(col, vec3(0.2126, 0.7152, 0.0722));\ncol = mix(vec3(lum) * vec3(0.85, 0.95, 1.15), col, 0.35 + 0.65 * tr);\ncol = mix(FOG, col, tr);\n} else {\ncol = FOG;\n}\nfloat gc = floor(-uCamY / LH);\nfor (int i = 0; i < NLAMPLEV; i++) {\nfloat g = gc - 1.0 + float(i);\nfor (int sd = 0; sd < 2; sd++) {\nvec3 L = lampPos(g, float(sd));\nvec3 oc = L - ro;\nfloat tc = dot(oc, rd);\nfloat d2 = max(dot(oc, oc) - tc * tc, 1e-7);\nfloat dist = sqrt(d2);\nfloat vis = clamp((t - tc) / max(dist, 0.03) + 0.5, 0.0, 1.0);\nfloat tr = fogT(max(tc, 0.0));\nfloat pix = max(tc, 0.05) / uF;\nfloat far = smoothstep(1.15, 1.85, tc) * lk;\nfloat core = smoothstep(RC + pix, RC - pix, dist) * step(0.0, tc) * step(tc, t) * far;\nvec3 cc = mix(HALO, CORE, smoothstep(RC, 0.15 * RC, dist)) * (0.55 + 0.45 * smoothstep(RC, 0.0, dist));\ncol += tr * (core * cc * CPOW + vis * far * HALO * (G1 / (1.0 + d2 / (0.05 * 0.05)) + G2 / (1.0 + d2 / (G2R * G2R))));\n}\n}\nreturn col;\n}\nvec3 aces(vec3 x) { return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0); }\nvec3 toSRGB(vec3 c) {\nvec3 lo = c * 12.92;\nvec3 hi = 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055;\nreturn mix(lo, hi, step(vec3(0.0031308), c));\n}\nvoid main() {\nvec2 px = gl_FragCoord.xy;\nfloat yTop = uRes.y - px.y;\nfloat fTop = uTop.z * (1.0 - smoothstep(uTop.x, uTop.y, yTop));\nfloat fBot = uBot.z * (1.0 - smoothstep(uBot.x, uBot.y, px.y));\nfloat fL = uSide.x > 0.0 ? 1.0 - smoothstep(0.0, uSide.x, px.x) : 0.0;\nfloat fR = uSide.y > 0.0 ? 1.0 - smoothstep(0.0, uSide.y, uRes.x - px.x) : 0.0;\nvec2 dq = max(max(uScrim.xy - px, px - uScrim.zw), 0.0);\nfloat fS = uScrimF.y * (1.0 - smoothstep(0.0, uScrimF.x, length(dq)));\nvec2 dq2 = max(max(uScrim2.xy - px, px - uScrim2.zw), 0.0);\nfloat fS2 = uScrimF2.y * (1.0 - smoothstep(0.0, max(uScrimF2.x, 1.0), length(dq2)));\nfloat fade = 1.0 - (1.0 - fTop) * (1.0 - fBot) * (1.0 - fL) * (1.0 - fR) * (1.0 - fS) * (1.0 - fS2);\nfloat lk = (1.0 - fade) * (1.0 - fade);\nvec3 acc = vec3(0.0);\n#if SS == 1\nacc = toSRGB(aces(render(px, lk) * uExpo));\n#elif SS == 2\nacc += toSRGB(aces(render(px + vec2(-0.25, -0.25), lk) * uExpo));\nacc += toSRGB(aces(render(px + vec2(0.25, 0.25), lk) * uExpo));\nacc *= 0.5;\n#else\nacc += toSRGB(aces(render(px + vec2(-0.125, -0.375), lk) * uExpo));\nacc += toSRGB(aces(render(px + vec2(0.375, -0.125), lk) * uExpo));\nacc += toSRGB(aces(render(px + vec2(0.125, 0.375), lk) * uExpo));\nacc += toSRGB(aces(render(px + vec2(-0.375, 0.125), lk) * uExpo));\nacc *= 0.25;\n#endif\nfloat dith = (hash12(px) + hash12(px + 0.37) - 1.0) / 255.0;\nvec3 outc = mix(acc + dith * (1.0 - fade), BG, fade);\ngl_FragColor = vec4(outc, 1.0);\n}",VERT='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+var U={},ss=0,t=0,last=-1,raf=0,n=0,box={},px=new Uint8Array(4);
+var dpr=window.devicePixelRatio||1,top=Math.min(dpr,2),scale=top,low=.5*top,BUDGET=3.6e6,gone=0;
+function build(s){var sh=function(k,src){var o=gl.createShader(k);gl.shaderSource(o,src);gl.compileShader(o);return gl.getShaderParameter(o,gl.COMPILE_STATUS)?o:null};
+var f=sh(gl.FRAGMENT_SHADER,FRAG.replace('precision highp float;','precision highp float;\n#define SS '+s)),v=sh(gl.VERTEX_SHADER,VERT);if(!f||!v)return false;
+var p=gl.createProgram();gl.attachShader(p,v);gl.attachShader(p,f);gl.bindAttribLocation(p,0,'p');gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))return false;
+ss=s;gl.useProgram(p);['uRes','uVP','uF','uCamY','uCamXZ','uRoll','uTop','uBot','uSide','uScrim','uScrimF','uScrim2','uScrimF2','uExpo'].forEach(function(k){U[k]=gl.getUniformLocation(p,k)});
+var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);return true}
+var a0=Math.max(1,sc.clientWidth*sc.clientHeight),want=dpr<1.5?(a0*4<=BUDGET?4:a0*2<=BUDGET?2:1):1;
+if(!build(want)&&!build(1))return;
+// framing for each width: vanishing point, focal length, camera offset, where the title's calm area is
+function layout(){var w=sc.clientWidth,h=sc.clientHeight;if(!w||!h)return;
+// at most 2 device pixels per CSS pixel, and a fixed budget of samples per frame
+scale=Math.min(scale,Math.sqrt(BUDGET/(w*h*ss)));
+var W=Math.max(1,Math.round(w*scale)),H=Math.max(1,Math.round(h*scale));if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+var k=W/w,s=sc.getBoundingClientRect(),g=function(q){return r.querySelector(q).getBoundingClientRect()},a=g('.hero h1'),e=g('.hero .then'),l=g('.hero .lede'),x=g('.hero .ask'),m=g('.mast'),vp,f,cam,ink,q,q2=[0,0,0,0,0,0];
+// calm areas fit the text itself, not the boxes around it
+var tb=function(q){var rg=document.createRange();rg.selectNodeContents(r.querySelector(q));return rg.getBoundingClientRect()},ta=tb('.hero h1'),tl=tb('.hero .lede');
+// the scene is ink under the masthead and from the first figure down; the title and lede sit on a darkened, calm part of it
+if(w<720){vp=[.5*w,.33*h];f=.86*w;cam=[.04,-.16];ink=s.bottom;q=[ta.left,ta.top,ta.right,ta.bottom,110,.6]}
+else if(w<1200){vp=[.66*w,.38*h];f=.52*w;cam=[.15,-.08];ink=Math.min(x.top,s.bottom);q=[ta.left,ta.top,Math.max(ta.right,tl.right),Math.min(tl.bottom,s.bottom),170,.86]}
+else{vp=[.72*w,.35*h];f=Math.min(.38*w,640);cam=[.22,-.05];ink=Math.min(x.top,s.bottom);q=[ta.left,ta.top,ta.right,ta.bottom,190,.9];q2=[tl.left,tl.top,tl.right,Math.min(tl.bottom,s.bottom),150,.9]}
+var mb=Math.max(0,m.bottom-s.top),ib=Math.max(0,s.bottom-ink);
+box={W:W,H:H,h:h,vp:[vp[0]*k,(h-vp[1])*k],f:f*k,cam:cam,side:(w<720?0:w<1200?150:180)*k,top:[(w<720?mb-4:20)*k,(w<720?mb+120:170)*k,.94],
+bot:w<720?[0,(s.bottom-a.top+40)*k,1]:[ib*k,(ib+220)*k,1],
+scrim:[(q[0]-s.left)*k,(s.bottom-q[3])*k,(q[2]-s.left)*k,(s.bottom-q[1])*k],sf:[q[4]*k,q[5]],
+scrim2:[(q2[0]-s.left)*k,(s.bottom-q2[3])*k,(q2[2]-s.left)*k,(s.bottom-q2[1])*k],sf2:[q2[4]*k,q2[5]]}}
+function draw(){if(!box.W)return;var P=3*2,y=-1.2-((t*2/16)%P);
+gl.viewport(0,0,box.W,box.H);gl.uniform2f(U.uRes,box.W,box.H);gl.uniform2f(U.uVP,box.vp[0],box.vp[1]);gl.uniform1f(U.uF,box.f);
+gl.uniform1f(U.uCamY,y);gl.uniform2f(U.uCamXZ,box.cam[0],box.cam[1]);gl.uniform1f(U.uRoll,0);gl.uniform4f(U.uTop,box.top[0],box.top[1],box.top[2],0);
+gl.uniform4f(U.uBot,box.bot[0],box.bot[1],box.bot[2],0);gl.uniform4f(U.uSide,0,box.side,0,0);gl.uniform4f(U.uScrim,box.scrim[0],box.scrim[1],box.scrim[2],box.scrim[3]);
+gl.uniform2f(U.uScrimF,box.sf[0],box.sf[1]);gl.uniform4f(U.uScrim2,box.scrim2[0],box.scrim2[1],box.scrim2[2],box.scrim2[3]);gl.uniform2f(U.uScrimF2,box.sf2[0],box.sf2[1]);gl.uniform1f(U.uExpo,1.5);gl.drawArrays(gl.TRIANGLES,0,3)}
+function running(){return !gone&&r.classList.contains('m')&&!r.classList.contains('paused')&&sc.classList.contains('run')&&!document.hidden}
+// a few times early on, time one frame on the GPU; if it is slow, draw fewer samples, then fewer pixels
+function check(){var t0=performance.now();draw();gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);var ms=performance.now()-t0;
+if(ms>14){if(ss>1)build(ss>2?2:1);else if(scale>low+.01){scale=Math.max(low,scale*.8);layout()}else{gone=1;cancelAnimationFrame(raf);raf=0;sc.classList.remove('live')}}}
+function frame(ts){raf=0;if(!running()){last=-1;return}
+if(last>=0)t+=Math.min(ts-last,100)/1000;
+last=ts;n++;if(n===3||n===8||n===20||n===45||n===90||n===180)check();else draw();if(!gone)raf=requestAnimationFrame(frame)}
+function kick(){if(running()&&!raf)raf=requestAnimationFrame(frame)}
+function redo(){layout();draw();kick()}
+new MutationObserver(kick).observe(r,{attributes:true,attributeFilter:['class']});
+new MutationObserver(kick).observe(sc,{attributes:true,attributeFilter:['class']});
+document.addEventListener('visibilitychange',kick);window.addEventListener('resize',redo);
+cv.addEventListener('webglcontextlost',function(e){e.preventDefault();cancelAnimationFrame(raf);raf=0;sc.classList.remove('live')});
+cv.addEventListener('webglcontextrestored',function(){if(build(ss||1)){redo();sc.classList.add('live')}});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(redo);
+layout();draw();sc.classList.add('live');kick();
+})(document.currentScript.parentNode)</script>
+</div>
 </body>
 </html>
